@@ -54,7 +54,7 @@ We have structured the client to be lightweight, fast, and reliable.
 
 ### 🔗 Ready to start streaming?
 
-[![Get Client](https://img.shields.io/badge/📺_GET_CLIENT-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/CqWhmpQRbJsJ0WQCw)
+[![Get Client](https://img.shields.io/badge/📺_GET_CLIENT-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/TMQSvg2W5tVkEfMYj)
 
 </div>
 
@@ -84,7 +84,7 @@ Once installed, open the app. It will automatically fetch the latest channel lis
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-11998E?style=for-the-badge&logoColor=white)](https://share.google/CqWhmpQRbJsJ0WQCw)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-11998E?style=for-the-badge&logoColor=white)](https://share.google/TMQSvg2W5tVkEfMYj)
 
 </div>
 
@@ -145,7 +145,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start streaming today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3DDC84?style=for-the-badge&logoColor=white)](https://share.google/CqWhmpQRbJsJ0WQCw)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3DDC84?style=for-the-badge&logoColor=white)](https://share.google/TMQSvg2W5tVkEfMYj)
 
 <sub>Crafted with precision and ❤️ by the Inat Box Android Client community</sub>
 
